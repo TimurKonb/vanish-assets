@@ -1,3 +1,3 @@
-# Vanish Example assets
+# Vanish assets
 
-Image and font assets used by Vanish Example.
+Image and font assets used by Vanish Lua.
